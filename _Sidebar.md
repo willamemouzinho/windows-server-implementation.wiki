@@ -10,6 +10,6 @@
 * [10. DHCP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/10.-DHCP-Server)
 * [11. Web Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/11.-Web-Server)
 * [12. FTP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/12.-FTP-Server)
-* [13. File Server]()
+* [13. File Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/13.-File-Server)
 * [14. Print Server]()
 * [15. Testando o servidor]()
