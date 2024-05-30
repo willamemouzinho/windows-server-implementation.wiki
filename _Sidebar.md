@@ -1,7 +1,6 @@
 
-**1. Informações Gerais**
-* [Sobre o projeto](https://github.com/willamemouzinho/server-implementation/wiki/Sobre-o-projeto)
 
+* [2. Sobre o projeto](https://github.com/willamemouzinho/windows-server-implementation/wiki/2.-Sobre-o-projeto)
 **2. Windows Server 2016**
 * [Requisitos mínimos](https://github.com/willamemouzinho/server-implementation/wiki/Requisitos-m%C3%ADnimos)
 * [Download da ISO](https://github.com/willamemouzinho/server-implementation/wiki/Download-da-ISO)
