@@ -5,7 +5,7 @@
 * [5. Criação da máquina virtual]()
 * [6. Instalação]()
 * [7. Pós-Instalação](https://github.com/willamemouzinho/windows-server-implementation/wiki/7.-P%C3%B3s%E2%80%90instala%C3%A7%C3%A3o)
-* [8. Configuração de IP]()
+* [8. Configuração de IP](https://github.com/willamemouzinho/windows-server-implementation/wiki/8.-Configura%C3%A7%C3%A3o-de-IP)
 * [9. Active Directory Domain Services e DNS Server]()
 * [10. DHCP Server]()
 * [11. Web Server]()
