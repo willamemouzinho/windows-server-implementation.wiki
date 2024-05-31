@@ -12,4 +12,4 @@
 * [12. FTP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/12.-FTP-Server)
 * [13. File Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/13.-File-Server)
 * [14. Print Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/14.-Print-Server)
-* [15. Testando o servidor]()
+* [15. Testando com uma máquina cliente]()
