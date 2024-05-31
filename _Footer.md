@@ -1,1 +1,0 @@
-[Próxima Seção: Instalação](https://github.com/willamemouzinho/windows-server-implementation/wiki/6.-Instala%C3%A7%C3%A3o)
