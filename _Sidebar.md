@@ -6,7 +6,7 @@
 * [6. Instalação](https://github.com/willamemouzinho/windows-server-implementation/wiki/6.-Instala%C3%A7%C3%A3o)
 * [7. Pós-Instalação](https://github.com/willamemouzinho/windows-server-implementation/wiki/7.-P%C3%B3s%E2%80%90instala%C3%A7%C3%A3o)
 * [8. Configuração de IP](https://github.com/willamemouzinho/windows-server-implementation/wiki/8.-Configura%C3%A7%C3%A3o-de-IP)
-* [9. Active Directory Domain Services e DNS Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/9.-AD-DS-e-DNS--Active-Directory-Domain-Services-e-DNS-Server)
+* [9. Active Directory Domain Services e DNS Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/9.-Active-Directory-Domain-Services-e-DNS-Server)
 * [10. DHCP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/10.-DHCP-Server)
 * [11. Web Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/11.-Web-Server)
 * [12. FTP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/12.-FTP-Server)
