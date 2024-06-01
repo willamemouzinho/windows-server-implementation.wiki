@@ -13,4 +13,4 @@
 * [12. FTP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/12.-FTP-Server)
 * [13. File Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/13.-File-Server)
 * [14. Print Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/14.-Print-Server)
-* [15. Testando o servidor com uma máquina cliente](https://github.com/willamemouzinho/windows-server-implementation/wiki/15.-Testando-o-servidor-com-uma-m%C3%A1quina-cliente)
+* [15. Testando o servidor com uma máquina cliente](https://github.com/willamemouzinho/windows-server-implementation/wiki/15.-Testando-o-servidor-em-uma-m%C3%A1quina-cliente)
