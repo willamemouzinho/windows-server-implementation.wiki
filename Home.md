@@ -18,7 +18,7 @@
       <td>Professor: <a href="https://github.com/agenteph">Paulo Henrique S. Barbosa</a></td>
     </tr>
     <tr>
-      <td>Aluno: Willame Mouzinho</td>
+      <td>Aluno: <a href="https://github.com/willamemouzinho">Willame Mouzinho</a></td>
     </tr>
   </tbody>
 </table>
