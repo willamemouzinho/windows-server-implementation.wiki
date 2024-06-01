@@ -1,4 +1,4 @@
-* [1. Home](https://github.com/willamemouzinho/windows-server-implementation/wiki/1.-Home)
+<!--* [1. Home](https://github.com/willamemouzinho/windows-server-implementation/wiki/1.-Home)-->
 * [1. Home](https://github.com/willamemouzinho/windows-server-implementation/wiki)
 * [2. Sobre o projeto](https://github.com/willamemouzinho/windows-server-implementation/wiki/2.-Sobre-o-projeto)
 * [3. Requisitos mínimos](https://github.com/willamemouzinho/windows-server-implementation/wiki/3.-Requisitos-m%C3%ADnimos)
