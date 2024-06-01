@@ -25,7 +25,7 @@
 
 ***
 
-Hello, esta wiki tem como objetivo documentar a implementação de um servidor Windows e de um servidor Linux para gerenciar uma rede local simulada em máquinas virtuais (com VirtualBox). O projeto faz parte da avaliação da disciplina de Redes de Computadores II do curso de Ciência da Computação.
+Hello World! Esta wiki tem como objetivo documentar a implementação de um servidor Windows para gerenciar uma rede local simulada em máquinas virtuais (com [VirtualBox](https://www.virtualbox.org/)). O projeto faz parte da avaliação da disciplina de Redes de Computadores II do curso de Ciência da Computação.
 
 Aqui abrangerei desde a instalação básica até a configuração de alguns serviços e funcionalidades essenciais para uma infraestrutura de rede. Navegue pelas seções para encontrar informações detalhadas sobre a implementação de cada servidor e procedimentos recomendados a fim de garantir um ambiente de rede estável, seguro e eficiente.
 
